@@ -1,0 +1,76 @@
+.* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe6ea, #fff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.title {
+  font-size: 3rem;
+  color: #b3002d;
+  margin-bottom: 15px;
+}
+
+.quote {
+  font-size: 1.1rem;
+  color: blue;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.quote span {
+  font-weight: bold;
+  color: #b3002d;
+}
+
+.rose-box {
+  width: 260px;
+  margin: auto;
+  animation: floatRose 4s ease-in-out infinite;
+}
+
+.rose-box img {
+  width: 100%;
+  filter: drop-shadow(0 15px 25px rgba(179, 0, 45, 0.4));
+}
+
+/* Animations */
+@keyframes floatRose {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .title {
+    font-size: 2.2rem;
+  }
+  .rose-box {
+    width: 200px;
+  }
+}
